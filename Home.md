@@ -22,7 +22,7 @@ Todas elas serão mescladas na branch develop.
 
 # O Problema
 
-Separamos as issues listadas acima em 4 problemas. Os três primeiros são referentes para a issue 133, enquanto o último se refere a issue 130:
+Separamos as issues listadas acima em 4 problemas. Os três primeiros são referentes a issue 133, enquanto o último se refere a issue 130:
 
 ## 1
 
