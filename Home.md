@@ -16,7 +16,7 @@ O grupo ficou responsável pelas issues "#130 Redirecionar usuários diretamente
 
 ### Política de branching adotada
 
-Fork no repositório original com a utilização de branchs per feature, ou seja, uma branch para cada uma das 4 funcionalidades.
+Fork no repositório original com a utilização de branches per feature, ou seja, uma branch para cada uma das 4 funcionalidades.
 
 Todas elas serão mescladas na branch develop.
 
