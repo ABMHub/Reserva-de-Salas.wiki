@@ -51,7 +51,7 @@ Todos os ícones devem ser gratuitos, quer seja necessário creditar o autor ou 
 
 - Eu como usuário gostaria que as informações dispostas na página show (a que mostra os detalhes da sala) fossem dispostas de maneira mais otimizada para melhorar a minha experiência de navegação.
 
-Em outras palavras, os objetivos é: mexer no front-end para deixá-lo mais bonito.
+Em outras palavras, o objetivo é: mexer no front-end para deixá-lo mais bonito.
 
 ### Regras de negócio
 
