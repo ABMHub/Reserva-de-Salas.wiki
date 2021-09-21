@@ -45,27 +45,6 @@ Todos os ícones devem ser gratuitos, quer seja necessário creditar o autor ou 
 * Caso Feliz:  O ícone é intuitivo.
 * Caso Triste: O ícone é ambíguo, não intuitivo, ou induz o usuário ao erro.
 
-## 1
-
-### Histórias de usuário 
-
-- Eu como usuário gostaria de poder clicar no nome da sala para conseguir ver seus detalhes como capacidade.
-- Eu como proprietário do site gostaria de transformar os campos "editar", "aluguel" e "deletar" em ícones para tornar a plataforma mais amigável para os usuários.
-
-Em outras palavras, os objetivos são: colocar o nome de cada sala como link e transformar os campos aluguel, editar e deletar em ícones
-
-### Regras de negócio
-
-Todos os ícones devem ser gratuitos, quer seja necessário creditar o autor ou não
-
-### Caso tristes e felizes
-
-- Caso Feliz: O link para o qual o usuário é redirecionado é de fato o link correto.
-- Caso Triste: O link para o qual o usuário é redirecionado está quebrado, não existe ou é incorreto.
-
-* Caso Feliz:  O ícone é intuitivo.
-* Caso Triste: O ícone é ambíguo, não intuitivo, ou induz o usuário ao erro.
-
 ## 2
 
 ### Histórias de usuário 
