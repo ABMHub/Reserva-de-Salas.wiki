@@ -13,7 +13,7 @@
 
 O grupo ficou responsável pelas issues "#130 Redirecionar usuários diretamente para o BackOffice" e "#133 Refatorar Show e Index das salas".
 
-A issue #130 é trivial, basta que o usuário recém logado seja direcionado ao backoffice, portanto, consideramos sua dificuldade como 1 ponto. A issue 133, por outro lado, recebeu 3 pontos de dificuldade, pois ela requer a implementação do histórico de todos os agendamentos feitos, e uma lista de todos os agendamentos em vigor.
+A issue #130 é relativamente fácil, basta que o usuário recém logado seja direcionado ao backoffice, portanto, consideramos sua dificuldade como 1 ponto. A issue 133, por outro lado, recebeu 3 pontos de dificuldade, pois ela requer a implementação do histórico de todos os agendamentos feitos, e uma lista de todos os agendamentos em vigor.
 
 A fim de melhorar a experiência geral do usuário, também serão adicionados ícones nos campos "aluguel", "editar", "deletar", bem como uma refatoração no HMTL/CSS da página, para que as informações sejam exibidas de maneira mais otimizada.
 
