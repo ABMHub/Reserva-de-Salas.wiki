@@ -26,6 +26,6 @@ A fim de melhorar a experiência geral do usuário, também serão adicionados �
 
 ### Política de branching adotada
 
-Fork no repositório original com a utilização de branches per feature, ou seja, uma branch para cada uma das 4 funcionalidades.
+Fork no repositório original com a utilização de branches per feature, ou seja, uma branch para cada uma das funcionalidades.
 
 Todas elas serão mescladas na branch develop.
