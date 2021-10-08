@@ -6,8 +6,8 @@
 
 - **Desenvolvedor**: Lucas de Almeida Bandeira Macedo - 190047089
 - **Scrum Master**: João Pedro Feliz de Almeida - 190015292
-- **Desenvolvedor**: João Víctor Siqueira de Araujo - 190031026
-- **Product Owner**: Alexsander Correa de Oliveira - 190023562
+- **Product Owner**: João Víctor Siqueira de Araujo - 190031026
+- **Desenvolvedor**: Alexsander Correa de Oliveira - 190023562
 
 ### Issues
 
