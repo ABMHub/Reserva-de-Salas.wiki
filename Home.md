@@ -29,3 +29,7 @@ A fim de melhorar a experiência geral do usuário, também serão adicionados �
 Fork no repositório original com a utilização de branches per feature, ou seja, uma branch para cada uma das funcionalidades.
 
 Todas elas serão mescladas na branch develop.
+
+### Pair Programming
+
+Para o desenvolvimento, utilizaremos a metodologia de programação em pares, que consiste basicamente na divisão da equipe de desenvolvimento em pares compostos por um observador e um motorista. Um grupo, composto por João Victor e Alexsander, ficará responsável pela issue 130, enquanto o grupo composto por Lucas e João Pedro, ficará responsável pela issue 133. Caso grupo um termine mais rápido que o outro, existe a possibilidade (indicada no .feature) de paralelizar a solução da issue 133, dividindo-a ainda mais.
