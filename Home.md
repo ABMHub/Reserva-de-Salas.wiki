@@ -1,6 +1,6 @@
 # Grupo 5: Planejamento
 
-## O Grupo e seu escopo
+## Sprint 1
 
 ### Alunos
 
@@ -33,3 +33,14 @@ Todas elas serão mescladas na branch develop.
 ### Pair Programming
 
 Para o desenvolvimento, utilizaremos a metodologia de programação em pares, que consiste basicamente na divisão da equipe de desenvolvimento em pares compostos por um observador e um motorista. Um grupo, composto por João Victor e Alexsander, ficará responsável pela issue 130, enquanto o grupo composto por Lucas e João Pedro, ficará responsável pela issue 133. Caso grupo um termine mais rápido que o outro, existe a possibilidade (indicada no .feature) de paralelizar a solução da issue 133, dividindo-a ainda mais.
+
+## Sprint 2
+
+- **Desenvolvedor**: João Pedro Feliz de Almeida - 190015292
+- **Scrum Master**: Lucas de Almeida Bandeira Macedo - 190047089
+- **Product Owner**: Alexsander Correa de Oliveira - 190023562
+- **Desenvolvedor**: João Víctor Siqueira de Araujo - 190031026
+
+A organização em duplas continuou durante esta sprint, e cada dupla implementou as funcionalidades os testes (cucumber e rspec) referentes aos cenários e as histórias de usuários que ficaram responsáveis, na sprint passada.
+
+Porém, em momentos, tivemos que modificar as organização das duplas, para explorar os pontos fortes de cada integrante do grupo.
