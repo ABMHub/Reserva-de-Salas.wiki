@@ -56,7 +56,7 @@ A organização, nessa sprint, não foi mais em duplas. Achamos mais prudente re
 
 ### Saikuro
 
-A gem Saikuro foi utilizad tanto no arquivo home_controller.rb quanto no arquivo rooms_controller.rb para medir a complexidade ciclomática dos métodos implementados index e show nesses dois arquivos. O método index ficou com complexidade 2 enquanto o método show ficou em 4. Após a refatoração do método do show, a complexidade ciclomática desse método decaiu para 2. Isso se deve pelo fato de que a função show foi separada em duas funções, a show e a select_appointments com complexidade ciclomática 2 também.
+A gem Saikuro foi utilizada tanto no arquivo home_controller.rb quanto no arquivo rooms_controller.rb para medir a complexidade ciclomática dos métodos implementados index e show nesses dois arquivos. O método index ficou com complexidade 2 enquanto o método show ficou em 4. Após a refatoração do método do show, a complexidade ciclomática desse método decaiu para 2. Isso se deve pelo fato de que o método show foi separado em dois, o show e o método privado select_appointments com complexidade ciclomática 2 também.
 
 ![Saikuro para home controller](https://i.imgur.com/gTw96sW.png)
 
