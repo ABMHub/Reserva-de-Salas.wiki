@@ -129,18 +129,22 @@ Este caminho triste funciona para as duas funcionalidades. Ele descreve uma situ
 #### HomeController - Redirecionamento
 
 * Happy Path.
+
 Foram realizados dois testes bem semelhantes: um em que o usuário está logado como administrador e outro como usuário comum.
 Em ambos os casos, uma vez que o usuário tenha efetuado ao login, ele deve ser redirecionado para o backoffice e não mais para index, como aconteceria caso ele não estivesse logado.
 
 * Sad Path.
+
 O caminho feliz consiste basicamente em uma situação em que o usuário não esteja logado no sistema, nesse caso, ao tentar acessar a página index ele deve ser bem sucedido.
 
 #### RoomsController - Agendamentos
 
 * Happy Path.
+
 Foram feitos testes para ver o conteúdo da tabela de agendamentos, para saber se o que foi retornado foi uma lista de históricos, ou uma lista de agendamentos futuros. Assim, foi feito um teste para testar o retorno dos agendamentos futuros, e outro para testar o retorno do histórico
 
 * Sad Path.
+
 Já para o Sad Path, o teste foi realizado para o caso de um usuário tentar acessar uma sala inexistente diretamente pela URL. Então, o comportamento esperado é um redirecionamento à index da Rooms.
 
 ### Antes e Depois
