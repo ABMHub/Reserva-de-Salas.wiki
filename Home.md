@@ -56,19 +56,19 @@ A organização, nessa sprint, não foi mais em duplas. Achamos mais prudente re
 
 ### Saikuro
 
-A gem Saikuro foi utilizada tanto no arquivo home_controller.rb quanto no arquivo rooms_controller.rb para medir a complexidade ciclomática dos métodos implementados index e show nesses dois arquivos. O método index ficou com complexidade 2 enquanto o método show ficou em 4. Após a refatoração do método do show, a complexidade ciclomática desse método decaiu para 2.
+A gem Saikuro foi utilizad tanto no arquivo home_controller.rb quanto no arquivo rooms_controller.rb para medir a complexidade ciclomática dos métodos implementados index e show nesses dois arquivos. O método index ficou com complexidade 2 enquanto o método show ficou em 4. Após a refatoração do método do show, a complexidade ciclomática desse método decaiu para 2. Isso se deve pelo fato de que a função show foi separada em duas funções, a show e a select_appointments com complexidade ciclomática 2 também.
 
-![Saikuro para home controller](https://i.imgur.com/wThPlrn.png)
+![Saikuro para home controller](https://i.imgur.com/gTw96sW.png)
 
-![Saikuro para rooms controller](https://i.imgur.com/WdRvcxB.png)
+![Saikuro para rooms controller](https://i.imgur.com/9KpUeKJ.png)
 
 ### RDoc
 
 Foram feitos comentários no padrão RDoc para os aquivos do controle da landing page e do controle das salas. O RDoc é uma ferramenta que lê esses comentários e gera uma documentação em HTML.
 
-![Rdoc para home controller](https://i.imgur.com/ouiUiNC.png)
+![Rdoc para home controller](https://i.imgur.com/wL8zJsS.png)
 
-![Rdoc para rooms controller](https://i.imgur.com/GJ9Wczc.png)
+![Rdoc para rooms controller](https://i.imgur.com/Sb4b8id.png)
 
 ### RubyCritic
 
@@ -76,15 +76,11 @@ O programa em questão analisou os métodos criados. No caso da feature de redir
 
 Aqui seguem as imagens demonstrando que para os métodos criados para as features, o rubycritic não tem nenhum tipo de comentário de erro.
 
-![Nota para a controller da room](https://i.imgur.com/x2kFxAV.png)
-
-![Não há warnings para a SHOW da rooms](https://i.imgur.com/KkCyWV8.png)
-
-![Não há warnings para o metodo privado "select appointments"](https://i.imgur.com/VGqQmqX.png)
+![Análise completa para o controle da home](https://i.imgur.com/3o2x6I0.png)
 
 Vale ressaltar que o único método no escopo do grupo era o "show", o resto da controller tem algumas falhas apontadas para o resto do código (vide Nota B), mas optamos por não refatorar o resto do arquivo para evitar conflitos com outros grupos que podem já estar fazendo isso.
 
-![Análise completa para o controle da home](https://i.imgur.com/awOZK8a.png)
+![Não há warnings para o metodo privado "select appointments"](https://i.imgur.com/CPzFh27.png)
 
 ### Simplecov
 
