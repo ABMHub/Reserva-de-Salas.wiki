@@ -66,9 +66,9 @@ A gem Saikuro foi utilizada tanto no arquivo home_controller.rb quanto no arquiv
 
 Foram feitos comentários no padrão RDoc para os aquivos do controle da landing page e do controle das salas. O RDoc é uma ferramenta que lê esses comentários e gera uma documentação em HTML.
 
-![Rdoc para home controller](https://i.imgur.com/wL8zJsS.png)
+![Rdoc para home controller](https://i.imgur.com/sqYjGBv.png)
 
-![Rdoc para rooms controller](https://i.imgur.com/Sb4b8id.png)
+![Rdoc para rooms controller](https://i.imgur.com/k5IShs7.png)
 
 ### RubyCritic
 
@@ -106,7 +106,7 @@ Serão explicados o porquê de cada path ser do jeito atual. No caso da segunda 
                 
 * Happy path: "Ter acesso aos recursos do backoffice".
                    
-Para demonstrar que a antiga página base (/index) não está sendo mais utilizada e não pode ser acessada, fazemos uma simulação em que a pessoa entra no site e tenta utilizar os recursos que existem no backoffice mas não existem na antiga landing page
+Para demonstrar que a antiga página base (/index) não está sendo mais utilizada uma vez que o usuário (ou administrador) esteja logado e não pode ser acessada (pois o usuário deve ser redirecionado para o backoffice), fazemos uma simulação via cucumber/capybara em que a pessoa realiza o login e é redirecionada para o backoffice.
                 
 * Sad path: "Ter acesso aos recursos do backoffice".
                     
