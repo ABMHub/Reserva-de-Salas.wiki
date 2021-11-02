@@ -56,7 +56,7 @@ A organização, nessa sprint, não foi mais em duplas. Achamos mais prudente re
 
 ### Saikuro
 
-A gem Saikuro foi utilizad tanto no arquivo home_controller.rb quanto no arquivo rooms_controller.rb para medir a complexidade ciclomática dos métodos implementados index e show nesses dois arquivos. O método index ficou com complexidade 2 enquanto o método show ficou em 4. Após a refatoração do método do show, a complexidade ciclomática desse método decaiu para 2.
+A gem Saikuro foi utilizada tanto no arquivo home_controller.rb quanto no arquivo rooms_controller.rb para medir a complexidade ciclomática dos métodos implementados index e show nesses dois arquivos. O método index ficou com complexidade 2 enquanto o método show ficou em 4. Após a refatoração do método do show, a complexidade ciclomática desse método decaiu para 2.
 
 ![Saikuro para home controller](https://i.imgur.com/wThPlrn.png)
 
@@ -96,7 +96,7 @@ A análise antes e depois da refatoração dos métodos podem ser vistas abaixo.
 
 ![simplecov controle da rooms](https://i.imgur.com/Bovnohb.png)
 
-[https://i.imgur.com/6rrUVr9.png](simplecov controle da home)
+![https://i.imgur.com/6rrUVr9.png](simplecov controle da home)
 
 Vale notar que, uma vez que nossa implementação se limitava ao método show na classe RoomsController, o arquivo por si só foi acusado com uma cobertura bem inferior a recomendada. Isso se deve ao fato de esses outros métodos serem responsabilidade dos outros grupos envolvidos no trabalho, de modo que uma vez que todas as issues sejam unidas espera-se obter uma cobertura consideravelmente maior. Entretanto, no que tange ao desenvolvido pelo grupo, perceba que todas as linhas dos métodos estão realçadas em verde, cor que indica que a linha está coberta por casos de teste.
 
