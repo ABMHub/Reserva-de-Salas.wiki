@@ -96,11 +96,9 @@ A análise antes e depois da refatoração dos métodos podem ser vistas abaixo.
 
 Vale notar que, uma vez que nossa implementação se limitava ao método show na classe RoomsController, o arquivo por si só foi acusado com uma cobertura bem inferior a recomendada. Isso se deve ao fato de esses outros métodos serem responsabilidade dos outros grupos envolvidos no trabalho, de modo que uma vez que todas as issues sejam unidas espera-se obter uma cobertura consideravelmente maior. Entretanto, no que tange ao desenvolvido pelo grupo, perceba que todas as linhas dos métodos estão realçadas em verde, cor que indica que a linha está coberta por casos de teste.
 
-### Happy path e Sad path
+### Cucumber - Happy Path e Sad Path
 
-O grupo 5 implementou 2 features diferentes, então happy path e sad path serão separados por elas. 
-
-Serão explicados o porquê de cada path ser do jeito atual. No caso da segunda feature, como tem duas funcionalidades bem definidas, existem 2 happy paths e 1 sad path.
+O nosso grupo ficou responsável por implementar 2 features diferentes, cada uma com happy path e sad path. A seguir, será explicado o porquê de cada path ser o que é. Para a segunda feature (Agendamentos), existem 2 happy paths e 1 sad path.
 
 #### Redirecionamento
                 
@@ -116,15 +114,34 @@ Para demonstar uma falha na hora de utilizar os recursos do backoffice, utilizam
                 
 * Happy path: "Ver agendamentos atuais de uma sala".
                     
-Este é o caminho feliz da funcionalidade que serve para mostrar todos os agendamentos que ainda não chegaram. Para isso, testamos um caso em que existe uma sala já com um agendamento feito para daqui a 6 dias.
+Este é o caminho feliz da funcionalidade que serve para mostrar todos os agendamentos que ainda não chegaram. Para isso, testamos um caso em que existe uma sala já com um agendamento feito para daqui a 7 dias às 10:00 horas e um agendamento para daqui a 15 dias às 12:00 horas.
                 
 * Happy path: "Ver histórico de agendamentos de uma sala".
                     
-Este é o caminho feliz da funcionalidade que serve para expor todos os agendamentos que já passaram. No mesmo molde do caminho feliz acima, testamos um caso em que uma sala tem um agendamento feito, porém, desta vez o agendamento em questão passou há 1 dia.
+Este é o caminho feliz da funcionalidade que serve para expor todos os agendamentos que já passaram. No mesmo molde do caminho feliz acima, testamos um caso em que uma sala tem dois agendamentos feito, porém, desta vez os agendamentos em questão foi realizado há 7 dias às 10:00 e há 6 dias às 12:00.
                 
 * Sad path: "Acessar as informações de uma sala".
                     
 Este caminho triste funciona para as duas funcionalidades. Ele descreve uma situação em que o usuário tenta acessar os agendamentos da sala diretamente pela URL, porém, ele coloca a ID de uma sala que não existe.
+
+### RSpec - Happy Path e Sad Path
+
+#### HomeController - Redirecionamento
+
+* Happy Path.
+Foram realizados dois testes bem semelhantes: um em que o usuário está logado como administrador e outro como usuário comum.
+Em ambos os casos, uma vez que o usuário tenha efetuado ao login, ele deve ser redirecionado para o backoffice e não mais para index, como aconteceria caso ele não estivesse logado.
+
+* Sad Path.
+O caminho feliz consiste basicamente em uma situação em que o usuário não esteja logado no sistema, nesse caso, ao tentar acessar a página index ele deve ser bem sucedido.
+
+#### RoomsController - Agendamentos
+
+* Happy Path.
+Foram feitos testes para ver o conteúdo da tabela de agendamentos, para saber se o que foi retornado foi uma lista de históricos, ou uma lista de agendamentos futuros. Assim, foi feito um teste para testar o retorno dos agendamentos futuros, e outro para testar o retorno do histórico
+
+* Sad Path.
+Já para o Sad Path, o teste foi realizado para o caso de um usuário tentar acessar uma sala inexistente diretamente pela URL. Então, o comportamento esperado é um redirecionamento à index da Rooms.
 
 ### Antes e Depois
 
