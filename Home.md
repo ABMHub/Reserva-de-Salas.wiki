@@ -96,7 +96,7 @@ A análise antes e depois da refatoração dos métodos podem ser vistas abaixo.
 
 ![simplecov controle da rooms](https://i.imgur.com/Bovnohb.png)
 
-![https://i.imgur.com/6rrUVr9.png](simplecov controle da home)
+![simplecov controle da home](https://i.imgur.com/6rrUVr9.png)
 
 Vale notar que, uma vez que nossa implementação se limitava ao método show na classe RoomsController, o arquivo por si só foi acusado com uma cobertura bem inferior a recomendada. Isso se deve ao fato de esses outros métodos serem responsabilidade dos outros grupos envolvidos no trabalho, de modo que uma vez que todas as issues sejam unidas espera-se obter uma cobertura consideravelmente maior. Entretanto, no que tange ao desenvolvido pelo grupo, perceba que todas as linhas dos métodos estão realçadas em verde, cor que indica que a linha está coberta por casos de teste.
 
