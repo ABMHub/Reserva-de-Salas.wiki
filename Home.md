@@ -5,7 +5,7 @@
 ### Alunos
 
 - **Desenvolvedor**: Lucas de Almeida Bandeira Macedo - 190047089
-- **Scrum Master**: João Pedro Feliz de Almeida - 190015292
+- **Scrum Master**: João Pedro Felix de Almeida - 190015292
 - **Product Owner**: João Víctor Siqueira de Araujo - 190031026
 - **Desenvolvedor**: Alexsander Correa de Oliveira - 190023562
 
@@ -36,7 +36,7 @@ Para o desenvolvimento, utilizaremos a metodologia de programação em pares, qu
 
 ## Sprint 2
 
-- **Desenvolvedor**: João Pedro Feliz de Almeida - 190015292
+- **Desenvolvedor**: João Pedro Felix de Almeida - 190015292
 - **Scrum Master**: Lucas de Almeida Bandeira Macedo - 190047089
 - **Product Owner**: Alexsander Correa de Oliveira - 190023562
 - **Desenvolvedor**: João Víctor Siqueira de Araujo - 190031026
@@ -47,7 +47,7 @@ Porém, em momentos, tivemos que modificar as organização das duplas, para exp
 
 ## Sprint 3
 
-- **Product Owner**: João Pedro Feliz de Almeida - 190015292
+- **Product Owner**: João Pedro Felix de Almeida - 190015292
 - **Scrum Master**: Lucas de Almeida Bandeira Macedo - 190047089
 - **Desenvolvedor**: Alexsander Correa de Oliveira - 190023562
 - **Desenvolvedor**: João Víctor Siqueira de Araujo - 190031026
@@ -100,7 +100,7 @@ Vale notar que, uma vez que nossa implementação se limitava ao método show na
 
 O grupo 5 implementou 2 features diferentes, então happy path e sad path serão separados por elas. 
 
-Serão explicados o por que de cada path ser do jeito atual. No caso da segundo feature, como tem duas funcionalidades bem definidas, existem 2 happy paths e 1 sad path.
+Serão explicados o porquê de cada path ser do jeito atual. No caso da segunda feature, como tem duas funcionalidades bem definidas, existem 2 happy paths e 1 sad path.
 
 #### Redirecionamento
                 
