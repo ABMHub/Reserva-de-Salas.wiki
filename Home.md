@@ -44,3 +44,106 @@ Para o desenvolvimento, utilizaremos a metodologia de programação em pares, qu
 A organização em duplas continuou durante esta sprint, e cada dupla implementou as funcionalidades os testes (cucumber e rspec) referentes aos cenários e as histórias de usuários que ficaram responsáveis, na sprint passada.
 
 Porém, em momentos, tivemos que modificar as organização das duplas, para explorar os pontos fortes de cada integrante do grupo.
+
+## Sprint 3
+
+- **Product Owner**: João Pedro Feliz de Almeida - 190015292
+- **Scrum Master**: Lucas de Almeida Bandeira Macedo - 190047089
+- **Desenvolvedor**: Alexsander Correa de Oliveira - 190023562
+- **Desenvolvedor**: João Víctor Siqueira de Araujo - 190031026
+
+A organização, nessa sprint, não foi mais em duplas. Achamos mais prudente revisar o código em equipe (todos os 4), para analisarmos os códigos uns dos outros de maneira menos enviesada possível. Isso realmente se mostrou eficiente, pois os comentários feitos para as gems foram muito mais claros se tivessem sido feitos individualmente pelos autores do código.
+
+### Saikuro
+
+A gem Saikuro foi utilizad tanto no arquivo home_controller.rb quanto no arquivo rooms_controller.rb para medir a complexidade ciclomática dos métodos implementados index e show nesses dois arquivos. O método index ficou com complexidade 2 enquanto o método show ficou em 4. Após a refatoração do método do show, a complexidade ciclomática desse método decaiu para 2.
+
+![Saikuro para home controller](https://i.imgur.com/wThPlrn.png)
+
+![Saikuro para rooms controller](https://i.imgur.com/WdRvcxB.png)
+
+### RDoc
+
+Foram feitos comentários no padrão RDoc para os aquivos do controle da landing page e do controle das salas. O RDoc é uma ferramenta que lê esses comentários e gera uma documentação em HTML.
+
+![Rdoc para home controller](https://i.imgur.com/ouiUiNC.png)
+
+![Rdoc para rooms controller](https://i.imgur.com/GJ9Wczc.png)
+
+### RubyCritic
+
+O programa em questão analisou os métodos criados. No caso da feature de redirecionamento para o Backoffice, o ABC Score já estava bom. Porém no caso da feature dos agendamentos das salas, foi necessário um pouco de refatoração para diminuir a complexidade dentro do método show. Desta forma, a parte que lidava com inicializar os agendamentos foi retirada da função em questão, e foi colocada em um método privado.
+
+Aqui seguem as imagens demonstrando que para os métodos criados para as features, o rubycritic não tem nenhum tipo de comentário de erro.
+
+![Nota para a controller da room](https://i.imgur.com/x2kFxAV.png)
+
+![Não há warnings para a SHOW da rooms](https://i.imgur.com/KkCyWV8.png)
+
+![Não há warnings para o metodo privado "select appointments"](https://i.imgur.com/VGqQmqX.png)
+
+Vale ressaltar que o único método no escopo do grupo era o "show", o resto da controller tem algumas falhas apontadas para o resto do código (vide Nota B), mas optamos por não refatorar o resto do arquivo para evitar conflitos com outros grupos que podem já estar fazendo isso.
+
+![Análise completa para o controle da home](https://i.imgur.com/awOZK8a.png)
+
+### Simplecov
+
+Com o objetivo de medir o quanto do código desenvolvido ao longo do projeto está coberto por testes, foi utilizada a gema SimpleCov, que faz uso da biblioteca de cobertura já presente no Ruby, mas facilita a análise gerando relatórios em HTML bastante intuitivos.
+
+No escopo da nossa issue, foram necessárias a implementação de dois métodos: index da classe HomeController e show da classe RoomsController e desde o início não tivemos problemas quanto a cobertura de testes. Contudo, após utilizarmos a ferramenta RubyCritic, a complexidade do método show foi acusada como alta, sendo indicada portanto a refatoração.
+
+A análise antes e depois da refatoração dos métodos podem ser vistas abaixo. Note que o if que determinava o valor da variável @appointments no método show se transformou em um método privado.
+
+![simplecov controle da rooms](https://i.imgur.com/Bovnohb.png)
+
+[https://i.imgur.com/6rrUVr9.png](simplecov controle da home)
+
+Vale notar que, uma vez que nossa implementação se limitava ao método show na classe RoomsController, o arquivo por si só foi acusado com uma cobertura bem inferior a recomendada. Isso se deve ao fato de esses outros métodos serem responsabilidade dos outros grupos envolvidos no trabalho, de modo que uma vez que todas as issues sejam unidas espera-se obter uma cobertura consideravelmente maior. Entretanto, no que tange ao desenvolvido pelo grupo, perceba que todas as linhas dos métodos estão realçadas em verde, cor que indica que a linha está coberta por casos de teste.
+
+### Happy path e Sad path
+
+O grupo 5 implementou 2 features diferentes, então happy path e sad path serão separados por elas. 
+
+Serão explicados o por que de cada path ser do jeito atual. No caso da segundo feature, como tem duas funcionalidades bem definidas, existem 2 happy paths e 1 sad path.
+
+#### Redirecionamento
+                
+* Happy path: "Ter acesso aos recursos do backoffice".
+                   
+Para demonstrar que a antiga página base (/index) não está sendo mais utilizada e não pode ser acessada, fazemos uma simulação em que a pessoa entra no site e tenta utilizar os recursos que existem no backoffice mas não existem na antiga landing page
+                
+* Sad path: "Ter acesso aos recursos do backoffice".
+                    
+Para demonstar uma falha na hora de utilizar os recursos do backoffice, utilizamos a situação em que o usuário em questão não consiga entrar no site, por ter digitado credenciais de forma errada. Desta maneira, ele não consegue utilizar os recursos do backoffice.
+             
+#### Agendamentos:
+                
+* Happy path: "Ver agendamentos atuais de uma sala".
+                    
+Este é o caminho feliz da funcionalidade que serve para mostrar todos os agendamentos que ainda não chegaram. Para isso, testamos um caso em que existe uma sala já com um agendamento feito para daqui a 6 dias.
+                
+* Happy path: "Ver histórico de agendamentos de uma sala".
+                    
+Este é o caminho feliz da funcionalidade que serve para expor todos os agendamentos que já passaram. No mesmo molde do caminho feliz acima, testamos um caso em que uma sala tem um agendamento feito, porém, desta vez o agendamento em questão passou há 1 dia.
+                
+* Sad path: "Acessar as informações de uma sala".
+                    
+Este caminho triste funciona para as duas funcionalidades. Ele descreve uma situação em que o usuário tenta acessar os agendamentos da sala diretamente pela URL, porém, ele coloca a ID de uma sala que não existe.
+
+### Antes e Depois
+
+| Rooms_Controller (:show)           | Antes | Depois |
+|------------------------------------|-------|--------|
+| Nº de Warnings (RubyCritic)        | 8     | 0      |
+| Nota (RubyCritic)                  | C     | B      |
+| Abrangência dos Testes (simplecov) | 100%  | 100%   |
+| Complexidade Ciclomática (saikuro) | 4, 0  | 2, 2   |
+| Documentação Gerada (RDoc)         | 0     | 1      |
+
+| Home_Controller (:show)            | Antes | Depois |
+|------------------------------------|-------|--------|
+| Nº de Warnings (RubyCritic)        | 1     | 0      |
+| Nota (RubyCritic)                  | A     | A      |
+| Abrangência dos Testes (simplecov) | 100%  | 100%   |
+| Complexidade Ciclomática (saikuro) | 2     | 2      |
+| Documentação Gerada (RDoc)         | 0     | 1      |
