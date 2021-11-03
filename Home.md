@@ -64,7 +64,7 @@ A gem Saikuro foi utilizada tanto no arquivo home_controller.rb quanto no arquiv
 
 ### RDoc
 
-Foram feitos comentários no padrão RDoc para os aquivos do controle da landing page e do controle das salas. O RDoc é uma ferramenta que lê esses comentários e gera uma documentação em HTML.
+Foram feitos comentários no padrão RDoc para os arquivos do controle da landing page e do controle das salas, no caso foram adicionados comentários sobre a classe HomeController e o método index, e também para a classe RoomsController e os métodos show e select_appointments, esse último sendo um método privado. O RDoc é uma ferramenta que lê esses comentários e gera uma documentação em HTML. 
 
 ![Rdoc para home controller](https://i.imgur.com/sqYjGBv.png)
 
@@ -80,7 +80,7 @@ Aqui seguem as imagens demonstrando que para os métodos criados para as feature
 
 Vale ressaltar que o único método no escopo do grupo era o "show", o resto da controller tem algumas falhas apontadas para o resto do código (vide Nota B), mas optamos por não refatorar o resto do arquivo para evitar conflitos com outros grupos que podem já estar fazendo isso.
 
-![Não há warnings para o metodo privado "select appointments"](https://i.imgur.com/CPzFh27.png)
+![Não há warnings para o método privado "select appointments"](https://i.imgur.com/CPzFh27.png)
 
 ### Simplecov
 
